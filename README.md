@@ -58,7 +58,7 @@ E-commerce desenvolvido com foco na comercialização de produtos, incluindo cat
 
 **Tecnologias:** Laravel, Vue.js e PostgreSQL.
 
-[Ver projetos no GitHub](https://github.com/NathanNTC)
+[Ver projetos no GitHub]([https://github.com/NathanNTC](https://github.com/NathanNTC/Aromas---Cuidados))
 
 ---
 
